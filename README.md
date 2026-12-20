@@ -1,30 +1,41 @@
 # Anthony Arnett
 
-I'm a software developer and stay-at-home dad based in Fort Wayne, Indiana. I'm currently finishing my B.S. in Computer Science at Southern New Hampshire University, concentrating in Software Engineering.
+Software developer, stay-at-home dad, and frequent contributor to my own backlog.
 
-Most of what I build starts with something I want to use myself. I enjoy working across the stack, from designing interfaces to building APIs and figuring out how everything fits together behind the scenes.
+I'm based in Fort Wayne, Indiana, and currently finishing my B.S. in Computer Science at Southern New Hampshire University, with a concentration in Software Engineering.
 
-## Projects
+I have a habit of looking at software and thinking, "I could probably build that myself." Occasionally, I'm right.
 
-- **[Arloski](https://arloski.com)** — A free weight-tracking platform inspired by my own experience losing over 100 pounds. Built with Astro, TypeScript, FastAPI, and Supabase.
+## What I'm building
 
-- **[Mercatum](https://anthonyarnett.com/projects/mercatum)** — A RuneScape 3 market intelligence platform with historical pricing, market analysis, and a companion plugin for tracking personal wealth.
+### [Arloski](https://arloski.com)
+A free weight-tracking platform inspired by my own experience losing over 100 pounds. I'm building something I'd genuinely enjoy using throughout my own weight loss journey.
 
-- **[SNHU Coursework](https://github.com/AnthonyArnett/SNHU-Coursework)** — Selected projects from my computer science degree, including embedded systems, computer graphics, mobile development, and artificial intelligence.
+`Astro` `TypeScript` `Python` `FastAPI` `Supabase`
 
-## Technologies
+### [Mercatum](https://anthonyarnett.com/projects/mercatum)
+A market intelligence platform for RuneScape 3, bringing together item prices, historical market data, and personal wealth tracking through a companion plugin.
 
-**Languages:** TypeScript, JavaScript, Python, Java, C++, SQL  
-**Frontend:** Astro, HTML, CSS  
-**Backend:** FastAPI, Supabase, PostgreSQL, SQLite  
-**Infrastructure:** Linux, Docker, Cloudflare, Git
+`Astro` `TypeScript` `Python` `FastAPI` `PostgreSQL`
 
-## Currently exploring
+### [Arnett Digital](https://arnettdigital.com)
+My independent web development business, helping small businesses establish and improve their online presence.
 
-- Applied artificial intelligence and automation
-- Self-hosting and home lab infrastructure
-- Game development with Phaser and TypeScript
+`Astro` `TypeScript` `CSS` `Cloudflare`
 
-## Connect
+## Beyond the browser
 
-[Website](https://anthonyarnett.com) · [LinkedIn](https://www.linkedin.com/in/anthonyarnett1) · [Email](mailto:me@anthonyarnett.com)
+Most of my personal projects involve web development, but I enjoy getting away from it occasionally. Lately, I've been experimenting with self-hosting, home lab infrastructure, artificial intelligence, and 2D game development.
+
+I also maintain a [coursework portfolio](https://github.com/AnthonyArnett/SNHU-Coursework) documenting my time at SNHU, including projects in embedded systems, computer graphics, mobile development, and reinforcement learning.
+
+## A few things I believe
+
+- A working solution doesn't necessarily mean a good solution.
+- Every dependency should have a good reason to be there.
+- Good design is worth the time it takes.
+- There is absolutely no reason for me to start another project right now.
+
+---
+
+[anthonyarnett.com](https://anthonyarnett.com) · [LinkedIn](https://www.linkedin.com/in/anthonyarnett1) · [Email](mailto:me@anthonyarnett.com)
