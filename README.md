@@ -1,33 +1,30 @@
 # Anthony Arnett
 
-Stay-at-home dad. CS undergrad. Building things between nap times.
+I'm a software developer and stay-at-home dad based in Fort Wayne, Indiana. I'm currently finishing my B.S. in Computer Science at Southern New Hampshire University, concentrating in Software Engineering.
 
-I'm finishing up my B.S. in Computer Science at Southern New Hampshire University, concentrating in Software Engineering.
-
-Most of my time goes toward raising my son, finishing school, and working on whatever project I've gotten myself into. I enjoy building web applications, figuring out how things work, and occasionally starting more projects than I probably should.
+Most of what I build starts with something I want to use myself. I enjoy working across the stack, from designing interfaces to building APIs and figuring out how everything fits together behind the scenes.
 
 ## Projects
 
-- **[Arlosky](https://anthonyarnett.com/projects/arlosky)** — A free weight-tracking app I'm building with progress tracking, achievements, and plans for community features.
+- **[Arloski](https://arloski.com)** — A free weight-tracking platform inspired by my own experience losing over 100 pounds. Built with Astro, TypeScript, FastAPI, and Supabase.
 
-- **[Mercatum](https://anthonyarnett.com/projects/mercatum)** — A RuneScape 3 market intelligence platform with a companion plugin for tracking wealth and market data.
+- **[Mercatum](https://anthonyarnett.com/projects/mercatum)** — A RuneScape 3 market intelligence platform with historical pricing, market analysis, and a companion plugin for tracking personal wealth.
 
-- **[Arnett Digital](https://arnettdigital.com)** — My small web development business focused on websites and digital services for local businesses.
+- **[SNHU Coursework](https://github.com/AnthonyArnett/SNHU-Coursework)** — Selected projects from my computer science degree, including embedded systems, computer graphics, mobile development, and artificial intelligence.
 
-- **[SNHU Coursework](https://github.com/AnthonyArnett/SNHU-Coursework)** — A collection of projects and assignments from my Computer Science degree.
+## Technologies
 
-## What I Work With
+**Languages:** TypeScript, JavaScript, Python, Java, C++, SQL  
+**Frontend:** Astro, HTML, CSS  
+**Backend:** FastAPI, Supabase, PostgreSQL, SQLite  
+**Infrastructure:** Linux, Docker, Cloudflare, Git
 
-**Frontend:** Astro · HTML · CSS · JavaScript · TypeScript
+## Currently exploring
 
-**Backend:** Python · FastAPI · Supabase · PostgreSQL
+- Applied artificial intelligence and automation
+- Self-hosting and home lab infrastructure
+- Game development with Phaser and TypeScript
 
-**Other:** Git · GitHub · Netlify · Linux · Java · C++
+## Connect
 
-Astro has become my go-to for web projects. I generally prefer keeping things simple rather than adding frameworks and dependencies I don't really need.
-
-## Elsewhere
-
-- **Website:** [anthonyarnett.com](https://anthonyarnett.com)
-- **LinkedIn:** [linkedin.com/in/anthonyarnett1](https://www.linkedin.com/in/anthonyarnett1)
-- **Email:** [me@anthonyarnett.com](mailto:me@anthonyarnett.com)
+[Website](https://anthonyarnett.com) · [LinkedIn](https://www.linkedin.com/in/anthonyarnett1) · [Email](mailto:me@anthonyarnett.com)
